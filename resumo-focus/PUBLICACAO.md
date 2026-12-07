@@ -22,8 +22,12 @@ menu do site como "Boletim Focus".
    (HTTP 401 ou 404): conferir a data do próximo relatório na agenda de
    bcb.gov.br/publicacoes/focus, **não publicar nada** e avisar quando rodar de novo.
    A página do site continua com o relatório anterior, que está datado.
+   No Windows local, o sandbox do Claude Code bloqueia DNS para bcb.gov.br
+   (`getaddrinfo failed`): isso não é relatório ausente — rodar o download
+   fora do sandbox.
 3. `python src/tabular_focus.py data/focus_AAAA-MM-DD.txt > focus.json`
    (se o script falhar, o layout do PDF mudou: não publicar com números digitados à mão).
+   No Windows, usar `PYTHONIOENCODING=utf-8`, senão o `print` falha nas setas ▲/▼.
 4. Copiar `focus/index.html` da semana anterior como modelo e trocar: título,
    subtítulo, a constante `D=` (JSON do passo 3), o comentário com o nome do
    .txt e a lista de destaques.
