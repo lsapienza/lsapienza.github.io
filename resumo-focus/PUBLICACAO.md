@@ -35,6 +35,8 @@ menu do site como "Boletim Focus".
    semana** (ver "Regra de ouro" no CLAUDE.md). Nada de diferenças calculadas
    (ex.: "corte de 0,25 p.p.") nem valores de semanas anteriores que não estejam
    nas colunas "Há 1/Há 4 semanas" do relatório atual.
+   Os quadros do topo mostram o primeiro ano com mediana atual (em dezembro a
+   Selic do ano corrente vira "—" no relatório e o quadro passa ao ano seguinte).
 6. Conferir a página (servidor local + navegador), commitar e dar push.
 
 ## Etapas antigas (e-mail e post de blog)
