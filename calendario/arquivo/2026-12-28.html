@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calendário Econômico Semanal</title>
+<style>
+:root{--bg:#f7f7f5;--card:#fff;--ink:#1d1f23;--mute:#6b7078;--line:#e3e4e1;--acc:#1f5fbf;--hi:#c0392b;--bc:#7b3fb0;--le:#1e8a5a;--chip:#eef0f3}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#15171a;--card:#1d2024;--ink:#e8e9eb;--mute:#9aa0a8;--line:#2d3136;--acc:#6fa3ff;--hi:#ff7a6b;--bc:#c49bff;--le:#5fd39a;--chip:#2a2e33}}
+:root[data-theme="dark"]{--bg:#15171a;--card:#1d2024;--ink:#e8e9eb;--mute:#9aa0a8;--line:#2d3136;--acc:#6fa3ff;--hi:#ff7a6b;--bc:#c49bff;--le:#5fd39a;--chip:#2a2e33}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.wrap{max-width:1100px;margin:0 auto;padding:24px 16px 48px}
+h1{font-size:22px;margin:0 0 4px}
+.sub{color:var(--mute);margin:0 0 16px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin-bottom:16px}
+.box h2{font-size:15px;margin:0 0 8px}
+.box ul{margin:0;padding-left:18px}
+.bar{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+.bar button{border:1px solid var(--line);background:var(--card);color:var(--ink);padding:5px 11px;border-radius:999px;cursor:pointer;font:inherit;font-size:13px}
+.bar button.on{background:var(--acc);border-color:var(--acc);color:#fff}
+.lbl{color:var(--mute);font-size:12px;align-self:center;margin-right:4px}
+.day{margin-top:18px}
+.day h3{font-size:15px;margin:0 0 6px;padding-bottom:4px;border-bottom:2px solid var(--acc)}
+.tbl{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.tbl th,.tbl td{padding:6px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.tbl th{font-size:12px;color:var(--mute);font-weight:600;background:var(--chip)}
+.tbl td.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.tbl td.t{white-space:nowrap;font-variant-numeric:tabular-nums;color:var(--mute)}
+.ctry{white-space:nowrap;font-size:12px}
+.imp{color:var(--hi);letter-spacing:-1px;white-space:nowrap}
+.tag{display:inline-block;font-size:11px;padding:1px 6px;border-radius:4px;margin-left:6px;border:1px solid currentColor}
+.tag.bc{color:var(--bc)}.tag.le{color:var(--le)}.tag.ad{color:var(--acc)}
+tr.high td.ev{font-weight:600}
+.note{color:var(--mute);font-size:12px}
+.empty{color:var(--mute);padding:8px}
+@media (max-width:640px){.tbl .hide-s{display:none}.tbl th,.tbl td{padding:5px 6px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<p class="note"><a href="/pt/index.html">← lsapienza.github.io</a> · <a href="/calendario/arquivo/">Semanas anteriores</a></p>
+<h1>Calendário Econômico Semanal — 28 de dezembro de 2026 a 1º de janeiro de 2027</h1>
+<p class="sub">Horários de Brasília (GMT−3). Dados americanos das 8h30 de Nova York saem às <b>10h30</b> de Brasília. Consenso de mercado: Investing.com (coletado em 28/12/2026, segunda-feira, por volta de 13h30 — os dados da manhã de segunda já haviam saído). Brasil, EUA, China, Japão, Zona do Euro, Alemanha e Reino Unido. <b>Semana encurtada pelo Ano-Novo:</b> o último pregão da B3 em 2026 é na quarta (30); não há pregão na quinta (31) nem na sexta (1º), e a bolsa volta na segunda, 4/1. As bolsas dos EUA abrem normalmente na quinta e fecham na sexta.</p>
+
+<div class="box">
+<h2>Destaques da semana</h2>
+<ul>
+<li><b>Brasil, terça e quarta:</b> <b>IGP-M de dezembro</b> (ter., 8h; ant. 1,24%; Itaú projeta 0,37% e 4intelligence, 0,47%) e <b>taxa de desemprego da Pnad</b> do trimestre até novembro (ter., 9h; ant. 5,1%; projeções de 5,0% a 5,1%). Na quarta: <b>resultado fiscal do setor público e dívida bruta</b> (8h30; dívida ant. 83,7% do PIB; projeções de déficit primário de R$ 8,2 bi a R$ 20,9 bi), <b>Caged de novembro</b> (14h30; ant. 3,27 mil vagas; projeções de 25 mil a 32,2 mil) e fluxo cambial (14h30). O Focus de hoje elevou o IPCA de 2026 de 5,20% para 5,21% e manteve o de 2027 em 5,38%. <b>Não há leilões regulares do Tesouro</b>; o próximo é em 5/1.</li>
+<li><b>EUA:</b> <b>ata do FOMC de 8–9/12</b> (qua., 16h), reunião que elevou os juros em 0,25 p.p., para 4,00%–4,25%. Sai uma semana depois de o núcleo do PCE de novembro ter chegado a 3,4% a/a, acima do consenso de 3,3%. Também na agenda: PMI de Chicago (qua., 11h45; consenso 56,1), seguro-desemprego (qui., 10h30; consenso 189 mil) e preços de imóveis (ter., 11h). Na segunda já saíram o déficit comercial de bens (US$ 162,7 bi, maior que o consenso de US$ 145,7 bi) e o Fed de Dallas (−1,9, contra 5,0). A agenda oficial do Fed não prevê discursos. <b>Leilões de Treasuries:</b> 2 e 5 anos (seg.) e 7 anos (ter., 15h), num total de US$ 183 bi, além de Bills.</li>
+<li><b>China:</b> <b>PMIs oficiais de dezembro</b> na quarta, às 22h30: industrial (consenso 49,3; ant. 49,4) e não manufatura (49,7; ant. 49,7). <b>Japão:</b> o <b>resumo das opiniões do BoJ</b> saiu no domingo à noite e cobre a reunião de 17–18/12, que elevou a taxa de 1,25% para 1,50% por 7 votos a 2; o texto pende para novas altas, sem indicar data. A produção industrial (0,2%, contra consenso de 1,3%) e o varejo (2,2%, contra 2,7%) decepcionaram. Mercados japoneses fechados na quinta e na sexta.</li>
+<li><b>Europa:</b> semana quase vazia. Zona do Euro: M3 e crédito de novembro (qua., 6h; consenso de 3,5% e 3,1%) e balanço semanal do Eurosistema (ter., 11h). Reino Unido: preços de imóveis Nationwide (qua., 4h) e feriado na segunda, em compensação ao Boxing Day. Não há indicadores da Alemanha no Investing.com. O BCE tem feriado na quinta e na sexta.</li>
+</ul>
+</div>
+
+<div class="bar" id="fc"><span class="lbl">País:</span></div>
+<div class="bar" id="ft"><span class="lbl">Tipo:</span></div>
+<div class="bar" id="fi"><span class="lbl">Importância:</span></div>
+<div id="out"></div>
+
+<div class="box" style="margin-top:20px">
+<h2>Fontes e notas</h2>
+<ul class="note">
+<li>Investing.com: calendário econômico (consenso “Projeção” e “Anterior”), filtrado para os 7 países. Foram omitidos itens muito granulares: posições da CFTC (segunda, 17h30), subitens da EIA e da MBA e variantes dos índices de preços de imóveis. Coleta na segunda, 28/12, por volta de 13h30. O Investing.com ainda não tinha consenso para IGP-M, desemprego, Caged e resultado fiscal no Brasil. Confira o site antes da divulgação.</li>
+<li>Valores com asterisco (*) não vêm do Investing.com e são projeções de casas, não consenso amplo. IGP-M: Itaú 0,37% e 4intelligence 0,47%. Desemprego: Itaú 5,1% e 4intelligence 5,0%, esta igual à mediana de mercado. Caged: Itaú 25 mil e 4intelligence 32,2 mil. Resultado primário: Itaú −R$ 8,2 bi e 4intelligence −R$ 20,9 bi. Todas citadas pelo Ativo Virtual (27/12).</li>
+<li>Itens já divulgados no momento da coleta aparecem com o resultado entre parênteses (“saiu …”). Os de domingo à noite estão no topo da segunda-feira, sem horário.</li>
+<li>Horário das estatísticas fiscais do BCB (quarta): Investing.com e BPMoney indicam 8h30; o Marcas e Mercados cita calendários oficiais com 11h30. Não consegui abrir o calendário do BCB para confirmar.</li>
+<li>Seguro-desemprego nos EUA: o Investing.com traz consenso de 189 mil; o Helious cita 185 mil. PMI de Chicago: 56,1 no Investing.com e 56,6 no Helious.</li>
+<li>Leilões do Treasury: datas do cronograma provisório do Treasury e volumes do TreasuryDirect. O Investing.com não listava os de 2 e 5 anos nem as Bills de 6 e 17 semanas. Os horários desses itens vêm do Helious; no de 2 anos, a Investrade indica 15h em vez de 13h30. As taxas anteriores das Notes de 2 e 5 anos são as dos leilões de novembro (TreasuryDirect).</li>
+<li>Balanço do Fed (H.4.1): sai duas vezes, na segunda (adiado do dia 24) e na quinta. O encerramento antecipado dos títulos americanos na quinta, às 16h de Brasília, é recomendação da SIFMA citada pelo Vanderbilt Report.</li>
+<li>Resultados da semana anterior: IPCA-15 de dezembro em 0,67% m/m (consenso 0,66%) e 5,08% em 12 meses; PCE dos EUA de novembro em 3,8% a/a, com núcleo de 0,2% m/m e 3,4% a/a; PIB americano do 3º trimestre mantido em 4,3%.</li>
+<li>Outras fontes (itens marcados “outra fonte”): BPMoney e Ativo Virtual (27/12), Gazeta Mercantil e Marcas e Mercados (28/12), Investrade, Helious e Vanderbilt Report; calendários do Federal Reserve, do BoJ, do BCE e do Ministério das Finanças do Japão (sem leilões de JGB na semana). BoJ, resumo das opiniões: InvestingLive. Tesouro Nacional: próximo leilão em 5/1, segundo o Daily Journal. A página de eventos do Banco da Inglaterra não carregou, e não foi possível confirmar se há algo previsto.</li>
+<li>Operações do BCB: não foram encontrados anúncios de swaps, leilões de linha ou compromissadas para esta semana. O PBoC faz operações compromissadas diárias, anunciadas no próprio dia. Agendas de diretores e operações são divulgadas no dia ou na véspera; verifique em bcb.gov.br. Datas e consensos podem mudar; confira antes de operar.</li>
+</ul>
+</div>
+</div>
+
+<script>
+// [dia, hora, país, importância(0-3), evento, consenso, anterior] — Investing.com
+const D=[[28,"","Reino Unido",0,"Reino Unido — Boxing Day, data compensada (feriado)","",""],[28,"","Japão",2,"Resumo das Opiniões do BoJ (reunião de 17–18/12) (dom. 27/12, 20h50; já divulgado)","",""],[28,"","Japão",2,"Produção Industrial (Mensal) (Nov) (dom. 27/12, 20h50; saiu 0,2%)","1,3%","-1,4%"],[28,"","Japão",1,"Produção Industrial Projeção 1 (Mensal) (Dez) (dom. 27/12, 20h50; saiu 2,4%)","","3,9%"],[28,"","Japão",1,"Produção Industrial Projeção 2 (Mensal) (Jan) (dom. 27/12, 20h50; saiu 13,6%)","","-1,1%"],[28,"","Japão",1,"Vendas no Varejo (Anual) (Nov) (dom. 27/12, 20h50; saiu 2,2%)","2,7%","3,7%"],[28,"","Japão",1,"Vendas em Varejistas de Grande Porte (dom. 27/12, 20h50; saiu -0,9%)","","1,9%"],[28,"08:25","Brasil",2,"Boletim Focus (já divulgado)","",""],[28,"08:30","Brasil",2,"Empréstimos Bancários (Mensal) (Nov) — estatísticas de crédito do BCB (saiu 0,8%)","","0,4%"],[28,"10:30","EUA",2,"Balança Comercial de Bens (Nov) (saiu -162,70B)","-145,70B","-149,68B"],[28,"10:30","EUA",2,"Nível de Estoques do Varejo excluindo Automóveis (Nov) (saiu -0,3%)","","0,5%"],[28,"10:30","EUA",1,"Estoques no Atacado (Mensal) (Nov) (saiu 0,2%)","0,5%","1,1%"],[28,"12:30","EUA",3,"Discurso de Trump, Presidente dos EUA","",""],[28,"12:30","EUA",1,"Índice de Atividade das Empresas Fed Dallas (Dez) (saiu -1,9)","5,0","6,8"],[28,"13:30","EUA",1,"Leilão Americano Bill a 3 meses (US$ 95 bi)","4,311%","4,345%"],[28,"13:30","EUA",1,"Leilão Americano Bill a 6 meses (US$ 82 bi)","","4,500%"],[28,"18:30","EUA",3,"Balanço Patrimonial do Federal Reserve (adiado de 24/12)","","6.750B"],[28,"18:30","EUA",1,"Saldos de reservas com bancos do Federal Reserve","","2,919T"],
+[29,"08:00","Brasil",3,"IGP-M (Mensal) (Dez)","","1,24%"],[29,"09:00","Brasil",3,"Taxa de Desemprego no Brasil — Pnad Contínua (tri. até Nov)","","5,1%"],[29,"10:55","EUA",1,"Índice Redbook (Anual)","","11,6%"],[29,"11:00","EUA",2,"Preços de Imóveis S&P/CS Composto-20 (s.a.s.) (Anual) (Out)","2,4%","2,6%"],[29,"11:00","EUA",2,"Preços de Imóveis S&P/CS Composto-20 (s.a.s.) (Mensal) (Out)","","-0,5%"],[29,"11:00","EUA",1,"Índice de Preços de Imóveis (Mensal) (Out)","0,1%","0,0%"],[29,"11:00","EUA",1,"Índice de Preços de Imóveis (Anual) (Out)","","2,5%"],[29,"12:30","EUA",1,"Perspectiva do Setor de Serviços de Texas — Fed Dallas (Dez)","","-2,1"],[29,"12:30","EUA",1,"Subíndice de Receita com Serviços Fed Dallas (Dez)","","4,5"],[29,"15:00","EUA",2,"Leilão Americano Note a 7 anos (US$ 44 bi)","","4,708%"],[29,"18:30","EUA",2,"Estoques de Petróleo Bruto Semanal API","","2,484M"],
+[30,"04:00","Reino Unido",2,"Índice de Preços de Imóveis Nationwide (Mensal) (Dez)","","-0,2%"],[30,"04:00","Reino Unido",2,"Índice Nationwide de Preços dos Imóveis (Anual) (Dez)","","0,0%"],[30,"06:00","Zona Euro",1,"Massa Monetária - Agregado M3 (Anual) (Nov)","3,5%","3,6%"],[30,"06:00","Zona Euro",1,"Empréstimos ao Setor Privado (Anual) (Nov)","3,1%","3,1%"],[30,"06:00","Zona Euro",1,"Empréstimos a Empresas não Financeiras (Nov)","","4,5%"],[30,"08:30","Brasil",3,"Resultado Primário do Setor Público (Superávit Orçamentário) (Nov)","","49,100B"],[30,"08:30","Brasil",3,"Dívida Bruta/PIB (Mensal) (Nov)","","83,7%"],[30,"08:30","Brasil",2,"Resultado Nominal do Setor Público (Balanço Orçamentário) (Nov)","","-75,900B"],[30,"08:30","Brasil",2,"Dívida Líquida/PIB (Nov)","","69,7%"],[30,"09:00","EUA",1,"Juros de Hipotecas de 30 anos MBA","","7,30%"],[30,"09:00","EUA",1,"Pedidos de Hipotecas MBA (Semanal)","","-6,0%"],[30,"11:45","EUA",2,"PMI de Chicago (Dez)","56,1","57,4"],[30,"12:30","EUA",3,"Estoques de Petróleo Bruto (EIA)","","0,828M"],[30,"12:30","EUA",2,"Estoques de Petróleo em Cushing","","1,218M"],[30,"12:30","EUA",1,"Estoques de Gasolina","","0,877M"],[30,"14:30","Brasil",3,"Índice de Evolução de Emprego do CAGED (Nov)","","3,27K"],[30,"14:30","Brasil",2,"Fluxo Cambial Estrangeiro (BCB)","","-2,843B"],[30,"15:00","EUA",2,"Contagem de Sondas Baker Hughes (antecipada)","","477"],[30,"16:00","EUA",3,"Atas da Reunião do FOMC (8–9/12)","",""],[30,"22:30","China",3,"PMI Industrial (Dez) — oficial (NBS)","49,3","49,4"],[30,"22:30","China",2,"PMI não-manufatura (Dez) — oficial (NBS)","49,7","49,7"],[30,"22:30","China",2,"PMI Composto (Dez) — oficial (NBS)","","50,0"],
+[31,"","Brasil",0,"Brasil — Véspera de Ano-Novo (feriado bancário; B3 sem pregão)","",""],[31,"","Alemanha",0,"Alemanha — Véspera de Ano-Novo (feriado; bolsa fechada)","",""],[31,"","Japão",0,"Japão — Mercados fechados (feriado)","",""],[31,"","Reino Unido",0,"Reino Unido — Véspera de Ano-Novo: encerramento mais cedo, às 12h30 de Londres (feriado parcial)","",""],[31,"09:00","Brasil",2,"Taxa de Longo Prazo TLP (Q1)","","9,29%"],[31,"10:30","EUA",3,"Pedidos Iniciais por Seguro-Desemprego","189K","181K"],[31,"10:30","EUA",2,"Pedidos Contínuos por Seguro-Desemprego","","1.652K"],[31,"10:30","EUA",1,"Média de Pedidos de Seguro-Desemprego (4 Semanas)","","184,50K"],[31,"12:30","EUA",1,"Estoque de Gás Natural","","-101B"],[31,"13:30","EUA",1,"Leilão Americano Bill a 4 semanas","","4,165%"],[31,"13:30","EUA",1,"Leilão Americano Bill a 8 semanas","","4,295%"],
+[1,"","Brasil",0,"Brasil — Ano-Novo (feriado)","",""],[1,"","EUA",0,"EUA — Ano-Novo (feriado)","",""],[1,"","China",0,"China — Ano-Novo (feriado)","",""],[1,"","Japão",0,"Japão — Ano-Novo (feriado)","",""],[1,"","Alemanha",0,"Alemanha — Ano-Novo (feriado)","",""],[1,"","Reino Unido",0,"Reino Unido — Ano-Novo (feriado)","",""]];
+// Itens adicionados de outras fontes — marcados com "outra fonte"
+const X=[[28,"","Brasil",1,"Relatório Mensal da Dívida Pública Federal — Tesouro (horário a confirmar)","",""],[28,"08:00","Brasil",1,"Sondagem da Indústria — FGV (Dez)","",""],[28,"13:30","EUA",2,"Leilão Americano Note a 2 anos (US$ 69 bi)","","4,700%"],[28,"15:00","EUA",2,"Leilão Americano Note a 5 anos (US$ 70 bi)","","4,719%"],[28,"20:50","Japão",1,"BoJ: Taxas médias contratadas de empréstimos (Nov)","",""],
+[29,"","Brasil",2,"Resultado do Tesouro Nacional — governo central (Nov) (horário a confirmar)","",""],[29,"08:00","Brasil",1,"Sondagens do Comércio e de Serviços — FGV (Dez)","",""],[29,"11:00","Zona Euro",1,"BCE: Demonstração financeira semanal do Eurosistema e atualização do APP/PEPP","",""],[29,"13:30","EUA",1,"Leilão Americano Bill a 6 semanas (US$ 90 bi)","",""],
+[30,"08:00","Brasil",1,"Indicador de Incerteza da Economia (IIE-Br) — FGV (Dez)","",""],[30,"13:30","EUA",1,"Leilão Americano Bill a 17 semanas","",""],
+[31,"","Zona Euro",0,"Zona Euro — BCE fechado (feriado)","",""],[31,"16:00","EUA",0,"EUA — Títulos: encerramento antecipado recomendado pela SIFMA; bolsas em horário normal (véspera de feriado)","",""],[31,"18:30","EUA",2,"Balanço Patrimonial do Federal Reserve (H.4.1)","",""],[1,"","Zona Euro",0,"Zona Euro — Ano-Novo; BCE fechado (feriado)","",""]];
+const PROJ={"IGP-M (Mensal) (Dez)":"0,37% a 0,47%","Taxa de Desemprego no Brasil — Pnad Contínua (tri. até Nov)":"5,0% a 5,1%","Índice de Evolução de Emprego do CAGED (Nov)":"25K a 32,2K","Resultado Primário do Setor Público (Superávit Orçamentário) (Nov)":"-20,9B a -8,2B"};
+const rows=D.map(r=>r.concat([0])).concat(X.map(r=>r.concat([1])));
+const typeOf=e=>/Trump/.test(e)?"Feriado/Evento":/Leilão/i.test(e)?"Leilão":/(feriado|eleições|Orçamento|Eurogrupo|Ecofin|Cúpula|Comissão Europeia|Projeções Econômicas)/i.test(e)?"Feriado/Evento":/(Discurso|Pronunciamento|\bAtas?\b|FOMC|BCE|BoJ|BoE|Copom|Selic|MPC|Comitê de Política Monetária|Livro Bege|Balanço Patrimonial|H\.4\.1|Saldos de reservas|Focus|Fluxo Cambial|CMN|Relatório Mensal do Banco Central|LPR|Relatório de Política Monetária|SCOOS|GDPNow|SLOOS|Refunding|captação|Estabilidade Financeira|Base Monetária|Fundos Fed)/.test(e)?"BC/Política":"Indicador";
+const C=["Todos","Brasil","EUA","China","Japão","Zona Euro","Alemanha","Reino Unido"],T=["Todos","Indicador","BC/Política","Leilão","Feriado/Evento"],I=[["Todas",0],["★★ ou mais",2],["★★★",3]];
+const FL={"Brasil":"🇧🇷","EUA":"🇺🇸","China":"🇨🇳","Japão":"🇯🇵","Zona Euro":"🇪🇺","Alemanha":"🇩🇪","Reino Unido":"🇬🇧"};
+const DAYS=[28,29,30,31,1];
+const DN={28:"Segunda-feira, 28 de dezembro",29:"Terça-feira, 29 de dezembro",30:"Quarta-feira, 30 de dezembro",31:"Quinta-feira, 31 de dezembro — Véspera de Ano-Novo",1:"Sexta-feira, 1º de janeiro — Ano-Novo"};
+let st={c:"Todos",t:"Todos",i:0};
+try{const s=JSON.parse(localStorage.getItem("calf")||"null");if(s)st=s}catch(e){}
+function bar(id,list,key,val){const el=document.getElementById(id);list.forEach(x=>{const lab=Array.isArray(x)?x[0]:x,v=Array.isArray(x)?x[1]:x;const b=document.createElement("button");b.textContent=(FL[lab]?FL[lab]+" ":"")+lab;b.onclick=()=>{st[key]=v;save();draw()};b.dataset.v=v;el.appendChild(b)})}
+function save(){try{localStorage.setItem("calf",JSON.stringify(st))}catch(e){}}
+const esc=s=>s.replace(/[&<>]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;"}[c]));
+function draw(){[["fc","c"],["ft","t"],["fi","i"]].forEach(([id,k])=>document.querySelectorAll("#"+id+" button").forEach(b=>b.classList.toggle("on",b.dataset.v==String(st[k]))));
+let h="";for(const d of DAYS){const rs=rows.filter(r=>r[0]==d&&(st.c=="Todos"||r[2]==st.c)&&(st.t=="Todos"||typeOf(r[4])==st.t)&&r[3]>=st.i).sort((a,b)=>(a[1]||"00:00").localeCompare(b[1]||"00:00"));
+h+=`<section class="day"><h3>${DN[d]}</h3>`;if(!rs.length){h+=`<div class="empty">Sem eventos para o filtro.</div></section>`;continue}
+h+=`<table class="tbl"><thead><tr><th>Hora</th><th>País</th><th class="hide-s">Imp.</th><th>Evento</th><th style="text-align:right">Consenso</th><th style="text-align:right">Anterior</th></tr></thead><tbody>`;
+for(const r of rs){const ty=typeOf(r[4]);const tg=ty=="BC/Política"?'<span class="tag bc">BC</span>':ty=="Leilão"?'<span class="tag le">leilão</span>':"";const ad=r[7]?'<span class="tag ad">outra fonte</span>':"";const pj=r[5]||(PROJ[r[4]]?PROJ[r[4]]+"*":"");
+h+=`<tr class="${r[3]>=3?"high":""}"><td class="t">${r[1]||"—"}</td><td class="ctry">${FL[r[2]]||""} ${r[2]}</td><td class="imp hide-s">${"★".repeat(r[3])}</td><td class="ev">${esc(r[4])}${tg}${ad}</td><td class="n">${pj||"—"}</td><td class="n">${r[6]||"—"}</td></tr>`}
+h+=`</tbody></table></section>`}
+h+=`<p class="note">Coleta em 28/12 (segunda, ~13h30). ★ = importância segundo o Investing.com (nos itens de “outra fonte”, atribuída por nós). * = consenso de outra fonte (ver notas).</p>`;
+document.getElementById("out").innerHTML=h}
+bar("fc",C,"c");bar("ft",T,"t");bar("fi",I,"i");draw();
+</script>
+</body>
+</html>
